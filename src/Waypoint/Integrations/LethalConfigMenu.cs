@@ -17,6 +17,7 @@ namespace Waypoint.Integrations
             LethalConfigManager.AddConfigItem(new TextInputFieldConfigItem(s.WheelKey, new TextInputFieldOptions { RequiresRestart = true }));
             LethalConfigManager.AddConfigItem(new FloatSliderConfigItem(s.WheelSensitivity, new FloatSliderOptions { Min = 0.2f, Max = 3f, RequiresRestart = false }));
             LethalConfigManager.AddConfigItem(new IntSliderConfigItem(s.NamesPerRing, new IntSliderOptions { Min = 4, Max = 16, RequiresRestart = false }));
+            LethalConfigManager.AddConfigItem(new FloatSliderConfigItem(s.WheelOpacity, new FloatSliderOptions { Min = 0.1f, Max = 1f, RequiresRestart = false }));
 
             foreach (var colour in s.Colours.Values)
             {

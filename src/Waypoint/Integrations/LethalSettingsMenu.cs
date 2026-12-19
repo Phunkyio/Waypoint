@@ -28,6 +28,11 @@ namespace Waypoint.Integrations
                     Text = "Names per ring", MinValue = 4, MaxValue = 16, WholeNumbers = true, Value = s.NamesPerRing.Value,
                     OnValueChanged = (self, v) => s.NamesPerRing.Value = (int)v
                 },
+                new SliderComponent
+                {
+                    Text = "Wheel opacity (0.1 see-through, 1 solid)", MinValue = 0.1f, MaxValue = 1f, Value = s.WheelOpacity.Value,
+                    OnValueChanged = (self, v) => s.WheelOpacity.Value = v
+                },
             };
 
             // A colour for each destination's line.

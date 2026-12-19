@@ -43,6 +43,7 @@ namespace Waypoint
         public readonly ConfigEntry<string> WheelKey;
         public readonly ConfigEntry<float> WheelSensitivity;
         public readonly ConfigEntry<int> NamesPerRing;
+        public readonly ConfigEntry<float> WheelOpacity;
 
         // Every destination is its own line, with its own colour.
         public readonly Dictionary<DestinationKind, LineColourSetting> Colours = new Dictionary<DestinationKind, LineColourSetting>();
@@ -64,6 +65,8 @@ namespace Waypoint
                 new ConfigDescription("How far the mouse moves the wheel's pointer.", new AcceptableValueRange<float>(0.2f, 3f)));
             NamesPerRing = cfg.Bind("Wheel", "NamesPerRing", 8,
                 new ConfigDescription("Teammate names that fit on the second ring before a third ring starts.", new AcceptableValueRange<int>(4, 16)));
+            WheelOpacity = cfg.Bind("Wheel", "Opacity", 0.3f,
+                new ConfigDescription("How solid the wheel's slices are: 0.1 is almost see-through, 1 is solid. The card in the middle is always solid.", new AcceptableValueRange<float>(0.1f, 1f)));
 
             Colours[DestinationKind.Ship] = new LineColourSetting(cfg, "Ship", "ship", LineColorPreset.Cyan);
             Colours[DestinationKind.MainEntrance] = new LineColourSetting(cfg, "MainEntrance", "main entrance", LineColorPreset.Green);

@@ -6,7 +6,7 @@ Only you need it installed. Waypoint adds no network objects and sends nothing t
 
 ## Features
 
-- **A hold-to-open wheel.** Hold the wheel key (Y by default), point with the mouse, and let go to pick a destination. Each choice shows its walking distance.
+- **A hold-to-open wheel.** Hold the wheel key (Y by default), point with the mouse, and let go to pick a destination. Each choice shows its walking distance. The wheel is a see-through ring of slices with icons, and a card in the middle spells out whatever you're pointing at: its full name, distance, and what letting go will do.
 - **Destinations:**
   - **Ship**
   - **Main entrance**
@@ -29,6 +29,7 @@ Settings live in `BepInEx/config/Phunkyio.Waypoint.cfg`. They also appear in [Le
 | Controls | `WheelKey` | `<Keyboard>/y` | Key to hold for the wheel. Any Unity Input System path. Needs a restart. |
 | Controls | `WheelSensitivity` | 1 | How far the mouse moves the wheel's pointer. |
 | Wheel | `NamesPerRing` | 8 | Teammate names on the second ring before a third ring starts. |
+| Wheel | `Opacity` | 0.3 | How solid the wheel's slices are, from 0.1 (almost see-through) to 1 (solid). The card in the middle is always solid. |
 | Colours | `Ship`, `MainEntrance`, `ClosestExit`, `Loot`, `Teammate` | Cyan, Green, Yellow, Orange, Pink | Each line's colour. `Custom` uses the matching `…Custom` hex code. |
 | Line | `Width` | 0.08 | Line width in metres. |
 | Line | `RefreshSeconds` | 0.5 | How often lines are recalculated. |
@@ -47,7 +48,7 @@ Settings live in `BepInEx/config/Phunkyio.Waypoint.cfg`. They also appear in [Le
 
 ## Status and known limitations
 
-Early: version 0.5.0. Only the first version (0.1.0) has been tried in the game. These haven't been yet: line colours, the loot ring, several lines at once, edge arrows, and the Mimics behaviour above. See [CHANGELOG.md](CHANGELOG.md) for what each version added.
+Early: version 0.5.0. Only the first version (0.1.0) has been tried in the game. These haven't been yet: the new wheel look, line colours, the loot ring, several lines at once, edge arrows, and the Mimics behaviour above. See [CHANGELOG.md](CHANGELOG.md) for what each version added.
 
 Known limitations:
 - **The Company moon (Gordion)** has no NavMesh in the base game, so lines there are straight and distances approximate.

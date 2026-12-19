@@ -4,6 +4,17 @@ All notable changes to Waypoint are listed here. The format follows [Keep a Chan
 
 Versions before 0.5.0 were local builds and aren't in this repository's history.
 
+## [Unreleased]
+
+Not yet tried in the game.
+
+### Changed
+- The wheel has a new look: a see-through ring of slices, each with an icon, its name and distance, and an edge in its line's colour (brighter when that line is on). A solid card in the middle shows whatever the pointer is on: the full name, the distance, and what letting go will do. Teammate names and the loot choices sit in an outer ring of their own slices. Everything is still drawn in code, so there's no asset bundle.
+- The wheel's first ring reaches a little further out (to match the new drawing), so the teammate and loot rings open a little later as you push outward.
+
+### Added
+- `Wheel.Opacity` setting (default 0.3): how solid the wheel's slices are, from almost see-through to solid. It's in LethalConfig and LethalSettings too.
+
 ## [0.5.0] - 2026-12-19
 
 First version in this repository. Not yet tried in the game.

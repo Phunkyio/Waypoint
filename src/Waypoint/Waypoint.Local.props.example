@@ -1,0 +1,14 @@
+<Project>
+  <!--
+    Copy this file to Waypoint.Local.props (same folder) and fill in your own paths.
+    Waypoint.Local.props is in .gitignore, so your paths and profile names stay off GitHub.
+  -->
+  <PropertyGroup>
+    <!-- Where Lethal Company is installed. -->
+    <GameDir>C:\Program Files (x86)\Steam\steamapps\common\Lethal Company</GameDir>
+    <!-- An r2modman profile with BepInEx and LethalSettings installed. -->
+    <MainProfile>$(APPDATA)\r2modmanPlus-local\LethalCompany\profiles\Default</MainProfile>
+    <!-- A profile with LethalConfig and LobbyCompatibility. Leave as is if MainProfile has them. -->
+    <ExtraProfile>$(MainProfile)</ExtraProfile>
+  </PropertyGroup>
+</Project>

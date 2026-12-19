@@ -1,0 +1,6 @@
+# Normalise line endings in the repo; keep C# diffs readable.
+* text=auto
+*.cs diff=csharp
+*.csproj text
+*.dll binary
+*.png binary
